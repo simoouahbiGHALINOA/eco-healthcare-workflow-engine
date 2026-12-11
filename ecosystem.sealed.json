@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-healthcare-workflow-engine",
+  "iv": "gNueepknOupIOBtY",
+  "authTag": "Qps5SyFdTvaJrcWPeOYpSQ",
+  "ciphertext": "JPYz-7aVXMhFBJ4LKb9G48dlKxHjNyTMU8pd6-yZQJhkduAuCL9Qv6daA8BfwCVL_Grt0LjeYRD01El1GJsvWAdQ74p8xWd6obVeI8Elh4CdW61bN3LQHG9I5Isn5OGgaiuDleKHkNR6lm2idIWFvqchQ149VEFsExTuUHzobJPBix3oCDBfhytT2qGHBsjQB9RRFvphdPnS-PXkgJtRC_bN7ZB1n4hlqmOPnr-KWgCkWRmuk7mj5GUOt5vHVfZ1idEMQSo6P5Al2MtnwRHAWOUbeX7kcCjfcBilipk6KsRGlsf7hKEc4qZbRYjPfruualJIvrVVnKhgqUAD6NKPWSs4dUxSylvDA_tPh81qSZRbiORGEAYKEpIPznfKqS3RGmZO2sm54k4yil-36POQv2COWwoIA2fN9dpqAb-U7sZqC9PymeU_yFot5h8ATIXHCjyBmSlF9xygFw7_w9V8dnD7n_DHEQNoeKj-O2kwFA05iXgi_w_DKufj_X97TvaBCA6aT1UEiNh9Yd_RU0dF-X9iTRzfkqR1BeursUt5uTW91Mab-0Gu0r1x52eglgxbyIqQKLWYr0Bdb9MqfHn2I9qaoedeNimlC3YnHtFpFJOnw0dZ20IoO_i8_0Rp6pnqklwT9eAbMKjnI7hoSug-anWZ_unYVpmXtie3wbu9-iTu6V5ZctYRsHZK5JoFtCvZpN3DH73yF52ec_X5YWpCPA1JULV__88Sd3-QpSsIaYJN9uORII_DB4tKSwXHkllVQYz4Pi-OwxAqrJ9Sd_bcXA",
+  "encryptedAt": "2026-12-11T08:11:24.001Z"
+}
