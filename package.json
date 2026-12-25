@@ -1,5 +1,5 @@
 {
-  "name": "eco-healthcare-workflow-engine",
+  "name": "@eco/healthcare-workflow-engine",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
